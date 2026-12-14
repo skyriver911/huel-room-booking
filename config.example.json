@@ -1,0 +1,12 @@
+{
+  "account": "填写本人登录名",
+  "members": ["填写同行人登录名"],
+  "rooms": [100455352, 100455356],
+  "start": "07:30",
+  "end": "09:30",
+  "purpose": "小组研讨",
+  "session_file": "/var/lib/library-booking/session.json",
+  "password_file": "/etc/library-booking/session.password",
+  "database": "/var/lib/library-booking/tasks.sqlite",
+  "floor_id": 100455315
+}

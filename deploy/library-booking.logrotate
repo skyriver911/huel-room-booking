@@ -1,0 +1,12 @@
+/var/lib/library-booking/tasks.sqlite.responses.log {
+    daily
+    rotate 30
+    maxage 30
+    missingok
+    ifempty
+    compress
+    delaycompress
+    dateext
+    create 0600 library-booking library-booking
+    su library-booking library-booking
+}

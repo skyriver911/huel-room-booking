@@ -1,0 +1,20 @@
+[Unit]
+Description=Library discussion room reservation
+After=network-online.target time-sync.target
+Wants=network-online.target
+
+[Service]
+User=library-booking
+WorkingDirectory=/opt/library-booking
+Environment=PLAYWRIGHT_BROWSERS_PATH=/opt/library-booking-browsers
+ExecStart=/opt/library-booking/.venv/bin/python booking.py --config /etc/library-booking/config.json serve
+StateDirectory=library-booking
+UMask=0077
+Restart=on-failure
+RestartSec=60
+RestartPreventExitStatus=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

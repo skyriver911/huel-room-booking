@@ -1,0 +1,45 @@
+{
+  "database": "/var/lib/library-booking/tasks.sqlite",
+  "accounts": [
+    {
+      "account": "账号1登录名",
+      "submit_delay_seconds": 0,
+      "members": [
+        "填写同行人登录名"
+      ],
+      "rooms": [
+        100455356,
+        100455376
+      ],
+      "start": "09:30",
+      "end": "15:30",
+      "purpose": "小组研讨",
+      "session_file": "/var/lib/library-booking/account1.session.json",
+      "password_file": "/etc/library-booking/account1.password",
+      "floor_ids": [
+        100455315,
+        100455319
+      ]
+    },
+    {
+      "account": "账号2登录名",
+      "submit_delay_seconds": 5,
+      "members": [
+        "账号2的同行人登录名"
+      ],
+      "rooms": [
+        100455356,
+        100455376
+      ],
+      "start": "15:30",
+      "end": "21:30",
+      "purpose": "小组研讨",
+      "session_file": "/var/lib/library-booking/account2.session.json",
+      "password_file": "/etc/library-booking/account2.password",
+      "floor_ids": [
+        100455315,
+        100455319
+      ]
+    }
+  ]
+}
